@@ -2,8 +2,8 @@ from leetcode_py import ListNode
 
 
 class Solution:
-    # Time: O(?)
-    # Space: O(?)
+    # Time: O(n)
+    # Space: O(1)
 
     def merge_2_lists(self, l1: ListNode[int] | None, l2: ListNode[int] | None) -> ListNode[int] | None:
         if l1 is None:
